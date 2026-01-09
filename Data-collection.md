@@ -41,7 +41,7 @@ out skel qt;
 - `nwr"amenity"="bench"` retrieves all nodes, ways, and relations tagged as benches within that area.
 - `out body; >; out skel qt;` outputs the data and its geometry.
 
-![OverpassTurbo](https://github.com/vsigno/WSMappingSensors/blob/main/assets/img/overpassturbo.jpg)
+![OverpassTurbo](https://github.com/vsigno/00MappingSensors/blob/main/assets/img/overpassturbo.jpg)
 
 > [!NOTE]
 > `Nodes` are single points defined by latitude and longitude. They represent specific locations (e.g. a tree, a bus stop). `Ways` are ordered lists of nodes forming a line or an area (e.g. roads, rivers, paths) or closed shapes (e.g. buildings, lakes). `Relations` are logical groupings of nodes, ways, and/or other relations (e.g. routes, administrative boundaries, or multipolygons).
@@ -64,7 +64,7 @@ This guarantees that we are getting benches from Nice in France, not from other 
 
 Using the `Export` button, we can export the dataset in the format we need (e.g. `GeoJSON`). We will used this information later on to place the urban sensors:
 
-![GeoJson Export](https://github.com/vsigno/WSMappingSensors/blob/main/assets/img/exportGeoJson.jpg)
+![GeoJson Export](https://github.com/vsigno/00MappingSensors/blob/main/assets/img/exportGeoJson.jpg)
 
 We can even be more specific using smaller areas
 
@@ -108,13 +108,13 @@ out skel qt;
 
 A quick way to test the collected data and its metadata, and, in many cases enough to create simple visualisations, is to use [kepler.gl](https://kepler.gl), a user‑friendly, web‑based tool that allows interactive mapping without complex setup, although it is more limited in terms of customisation and integration into more advanced visualisation systems.
 
-![kepler](https://github.com/vsigno/WSMappingSensors/blob/main/assets/img/kepler.jpg)
+![kepler](https://github.com/vsigno/00MappingSensors/blob/main/assets/img/kepler.jpg)
 
 
 Simply click `Add Data` on the [kepler.gl](https://kepler.gl) website and drag and drop the GeoJSON file created using Overpass Turbo. [kepler.gl](https://kepler.gl) will automatically recognise the file and visualise it on the map.
 By hovering over each point, additional information can be displayed depending on the metadata contained in the original dataset. In this case, the metadata includes attributes such as the material of the bench and a Boolean value indicating whether or not the bench has a backrest.
 
-![kepler](https://github.com/vsigno/WSMappingSensors/blob/main/assets/img/bench_kepler.jpg)
+![kepler](https://github.com/vsigno/00MappingSensors/blob/main/assets/img/bench_kepler.jpg)
 
 
 > [!NOTE]
