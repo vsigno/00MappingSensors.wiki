@@ -1,7 +1,7 @@
-<!-- summary: Create interactive Web Maps using DeckGL, ECharts and Open Data, for sensor mapping
-id: WebMap-2026
+<!-- summary: Create interactive Web Maps using DeckGL and Open Data, for sensor mapping
+id: WebMapSensors-2026
 categories: External
-tags: DeckGL, ECharts, charts, Web-mapping, HTML, JavaScript, 2025-2026
+tags: DeckGL, MQTT, Web-mapping, HTML, JavaScript, 2025-2026
 status: Published
 authors: Valerio Signorelli -->
 
