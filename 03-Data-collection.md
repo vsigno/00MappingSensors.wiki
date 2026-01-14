@@ -11,7 +11,7 @@ Platforms like [OpenStreetMap](https://www.openstreetmap.org/#map=9/43.427/6.518
 
 ## Option B: Create Your Own Dataset
 
-It is possible to create our won dataset via remote mapping, using tools like [geojson.io](geojson.io) to manually digitize benches based on satellite imagery for example. Or via field survey, by collecting data on-site using GPS-enabled devices and mobile mapping apps (e.g. [QField](https://qfield.org/)).
+It is possible to create our won dataset via remote mapping, using tools like [geojson.io](geojson.io) to manually digitize benches based on satellite imagery for example. Or via field survey, by collecting data on-site using GPS-enabled devices and mobile mapping apps (e.g. [QField](https://qfield.org/); [SMASH](https://www.geopaparazzi.org/smash/)).
 
 
 ### Option A, Overpass Turbo
