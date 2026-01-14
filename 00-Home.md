@@ -13,8 +13,7 @@ authors: Valerio Signorelli -->
 - Use vector map providers [MapLibre](https://maplibre.org), [CARTO](https://carto.com/basemaps)
 - Import and visualise spatial datasets
 - Query and interact with the map's features
-- Create and embed charts
 - Use real time data
 - Build and publish your website
 
-![Bike docks location](https://github.com/vsigno/00MappingCharting/blob/main/assets/img/deckgl_echart_01.gif)
+![Bench Real Time](https://github.com/vsigno/00MappingSensors/blob/main/assets/img/benchIconRT.jpg)
