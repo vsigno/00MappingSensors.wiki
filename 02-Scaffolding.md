@@ -4,7 +4,10 @@ We will be using [ViteJS](https://vitejs.dev/), a frontend build tool for web pr
 
 Let’s begin by creating a new folder on our system and opening it in `VSCode`. 
 * from the top menu, select `Terminal -> New Terminal` 
-* type `npm create vite@latest`
+* type:
+```bash
+npm create vite@latest
+```
 
 > [!NOTE]
 > `npm` (Node Package Manager) is a tool that comes with `Node.js`. It helps to install, manage, and share packages, which are reusable pieces of code made by other developers. In a `Vite.js` project, `npm` is used to install libraries, plugins and other tools that make development faster and easier. Think of it as an app store for your code.
