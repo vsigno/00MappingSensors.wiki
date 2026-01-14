@@ -68,6 +68,8 @@ This will be sufficient to enable the connection; whether it is successful or no
 
 To change the colours of the icons according to the values received by the sensors, we use [D3](https://d3js.org/) as a colour‑mapping utility. In this case, a `scaleThreshold` is used to divide the data into discrete ranges and assign a specific colour to each range. Lower values are mapped to red, indicating low occupation, while higher values progressively shift towards green. 
 
+* add the import of `d3` and after that the `colorScaleFunction`
+
 ```js
 import * as d3 from 'd3';
 
