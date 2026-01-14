@@ -36,7 +36,7 @@ In addition to the basic packages, we now need to install some additional librar
 
 Exit the local server by pressing `CTRL+C` or `Option+C` with the _Terminal_ on focus. We can download all of them in one go with the following command:
 
-```console
+```bash
 npm install "@deck.gl/core" "@deck.gl/carto" maplibre-gl "@deck.gl/layers" "@deck.gl/mapbox" 
 ```
 
