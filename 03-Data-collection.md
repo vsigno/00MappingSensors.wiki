@@ -14,12 +14,12 @@ Platforms like [OpenStreetMap](https://www.openstreetmap.org/#map=9/43.427/6.518
 It is possible to create our won dataset via remote mapping, using tools like [geojson.io](geojson.io) to manually digitize benches based on satellite imagery for example. Or via field survey, by collecting data on-site using GPS-enabled devices and mobile mapping apps (e.g. [QField](https://qfield.org/)).
 
 
-## Option A: Overpass Turbo
+### Option A, Overpass Turbo
 
 What is [Overpass Turbo](https://overpass-turbo.eu/)?
 [Overpass Turbo](https://overpass-turbo.eu/) is a web-based tool that allows you to query and extract data from OpenStreetMap (OSM) using the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API). It provides a map interface and a query editor where you can write custom queries to retrieve specific amenities and features such as benches, trees, or street furniture.
 
-### Identifying Tags in OpenStreetMap
+#### Identifying Tags in OpenStreetMap
 
 Before writing a query, you need to know which tags describe the feature you want.
 In [OpenStreetMap](https://www.openstreetmap.org/#map=9/43.427/6.518) website, click the info icon (arrow) on the map and select a feature (e.g. `a bench`). This will display the tags associated with that feature, such as `amenity=bench`.
