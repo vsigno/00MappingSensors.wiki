@@ -1,6 +1,6 @@
-There are several approaches to developing and deploying web-mapping visualizations. These range from an immediate method using pure JavaScript and HTML, where entire libraries are loaded in the head of the page, to more contemporary methods employing frameworks like [React](https://react.dev/), [Angular](https://angular.io/), and [Vue.js](https://vuejs.org/). 
-In this workshop, we are not going to use any of the above frameworks, but we will explore the use of [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) that allow us import only the code (the module) we need, rather than entire libraries, helping in keeping a cleaner, more maintainable, and faster code.
-We will be using [ViteJS](https://vitejs.dev/), a frontend build tool for web projects. ViteJS is designed to offer an instant server start and features on-demand file serving over native [ES modules](https://hacks1.wpenginepowered.com/2018/03/es-modules-a-cartoon-deep-dive/) eliminating the need for bundling during development. For production, it bundles code with [Rollup](https://rollupjs.org/), ensuring highly optimized static assets.
+There are several approaches to developing and deploying web-mapping visualisations. These range from an immediate method using pure JavaScript and HTML, where entire libraries are loaded in the head of the page, to more contemporary methods employing frameworks like [React](https://react.dev/), [Angular](https://angular.io/), and [Vue.js](https://vuejs.org/). 
+In this workshop, we are not going to use any of the above frameworks, but we will explore the use of [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) that allow us to import only the code (the module) we need, rather than entire libraries, helping in keeping a cleaner, more maintainable, and faster code.
+We will be using [ViteJS](https://vitejs.dev/), a frontend build tool for web projects. ViteJS is designed to offer an instant server start and features on-demand file serving over native [ES modules](https://hacks1.wpenginepowered.com/2018/03/es-modules-a-cartoon-deep-dive/), eliminating the need for bundling during development. For production, it bundles code with [Rollup](https://rollupjs.org/), ensuring highly optimised static assets.
 
 Let’s begin by creating a new folder on our system and opening it in `VSCode`. 
 * from the top menu, select `Terminal -> New Terminal` 
@@ -13,7 +13,7 @@ npm create vite@latest
 > `npm` (Node Package Manager) is a tool that comes with `Node.js`. It helps to install, manage, and share packages, which are reusable pieces of code made by other developers. In a `Vite.js` project, `npm` is used to install libraries, plugins and other tools that make development faster and easier. Think of it as an app store for your code.
 
 > [!NOTE]
-> if the command throw an error, in Windows you will need to change the `Terminal` form `powershell` to `command prompt` or  `cmd`.
+> if the command throws an error, in Windows, you will need to change the `Terminal` form `powershell` to `command prompt` or  `cmd`.
 
 > [!NOTE]
 > If [npm](https://docs.npmjs.com/about-npm) prompted to install `vite@latest` package , do proceed with the installation.
@@ -32,7 +32,7 @@ In addition to the basic packages, we now need to install some additional librar
 - `@deck.gl/carto`, the CARTO extension;
 - `maplibre-gl`, the Maplibre extension;
 - `@deck.gl/layers`, the core layers used by DeckGL to visualise data;
-- `@deck.gl/mapbox`, this is needed for Maplibre as well and to load DeckGl on top of it; 
+- `@deck.gl/mapbox`, this is needed for Maplibre as well, and to load DeckGl on top of it; 
 
 Exit the local server by pressing `CTRL+C` or `Option+C` with the _Terminal_ on focus. We can download all of them in one go with the following command:
 
@@ -40,4 +40,4 @@ Exit the local server by pressing `CTRL+C` or `Option+C` with the _Terminal_ on 
 npm install "@deck.gl/core" "@deck.gl/carto" maplibre-gl "@deck.gl/layers" "@deck.gl/mapbox" 
 ```
 
-We are now ready to develop our web visualization. We might need to install additional packages later on, but the ones listed above provide a solid starting point.
+We are now ready to develop our web visualisation. We might need to install additional packages later on, but the ones listed above provide a solid starting point.
